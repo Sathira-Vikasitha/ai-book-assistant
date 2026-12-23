@@ -1,0 +1,1 @@
+I have started this project to get hands on experiences for agentic ai.
